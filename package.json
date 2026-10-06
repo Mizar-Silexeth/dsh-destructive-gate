@@ -1,0 +1,36 @@
+{
+  "name": "dsh-destructive-gate",
+  "version": "0.1.0",
+  "description": "破坏性操作闸门：删除类操作执行前弹给主人确认（一次性授权），增加写入免授权（零依赖）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./classify": "./lib/classify.js"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/classify.test.mjs"
+  },
+  "peerDependencies": {
+    "cordis": ">=4.0.0-rc <5"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "safety",
+    "approval",
+    "destructive"
+  ]
+}

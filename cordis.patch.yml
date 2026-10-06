@@ -1,0 +1,4 @@
+# dsh-destructive-gate：删除等破坏性操作执行前弹给主人确认（一次性授权）；增加写入免授权。
+- insert:
+    - id: destructive-gate
+      name: dsh-destructive-gate
