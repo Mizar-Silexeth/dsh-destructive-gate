@@ -165,8 +165,8 @@ check('allowPatterns 命中 /tmp/', () => {
   assert.equal(isAllowlisted(verdict, ['/var/folders/']), false);
 });
 check('allowPatterns 通配', () => {
-  const verdict = classifyBash('rm -f /Users/mac/build/cache.bin');
-  assert.equal(isAllowlisted(verdict, ['/Users/mac/build/*']), true);
+  const verdict = classifyBash('rm -f /Users/you/build/cache.bin');
+  assert.equal(isAllowlisted(verdict, ['/Users/you/build/*']), true);
 });
 
 console.log(`\n结果：${passed} 通过 / ${failed} 失败`);
